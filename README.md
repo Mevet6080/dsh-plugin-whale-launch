@@ -20,8 +20,34 @@
 
 ## 安装与关闭
 
+### 从 GitHub 安装
+
+在 DSH 里打开 **插件 → 添加插件**，填入仓库地址：
+
+```
+https://github.com/Mevet6080/dsh-plugin-whale-launch
+```
+
+或使用 CLI：
+
+```bash
+dsh plugin --profile web add github:Mevet6080/dsh-plugin-whale-launch
+```
+
+桌面端 profile 可把 `--profile web` 换成 `--profile desktop`；也可以下载仓库 ZIP，解压后在 **添加插件** 里直接选择解压后的文件夹。如果之前装过旧版本，请先卸载再安装（插件 id 均为 `whale-launch`）。
+
+### 本地 bundle
+
 由 DSH 的插件管理器安装为本地 bundle（`install_bundle`，或 **插件 → 添加插件** 选择本目录）。
 关闭插件即彻底移除动画；重新启用后下一次启动会再播放一轮。
+
+## 分类与兼容
+
+- **分类**：UI & Experience（`interface`）
+- **兼容**：DeepSeek Harness Web / Desktop 客户端，Cordis 插件规范；无需额外依赖或构建。
+- **权限**：客户端只注册 `shell.overlay` 启动层、读取主题 token 与 `sessionStorage`；不联网、不读写本地文件。
+- **许可**：MIT（鲸鱼图集见 `NOTICE.md`）
+- **作者**：Mevet6080
 
 ## 文件
 
@@ -39,3 +65,9 @@
 
 本插件代码 MIT，见 `LICENSE`；鲸鱼图集来自 `@deepseek-ai/dsh-client-ui-brand-official`
 （MIT，© DeepSeek），来源与许可全文见 `NOTICE.md`。
+
+## 收录授权
+
+This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information.
+
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库并展示其插件信息。
