@@ -1,5 +1,7 @@
 # 鲸鱼启动动画 · Whale launch animation
 
+[![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/mevet6080/dsh-plugin-whale-launch)
+
 给 DeepSeek Harness 的 Web / Desktop 客户端加一个约三秒的启动动画：界面先被一层主题底色盖住，
 官方像素鲸鱼跃水而出，随后"DEEPSEEK HARNESS"字标与进度细线出现，播放结束淡出回到工作区。
 
