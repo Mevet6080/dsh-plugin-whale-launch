@@ -1,10 +1,18 @@
 {
   "name": "dsh-plugin-whale-launch",
   "version": "1.0.0",
-  "private": true,
   "type": "module",
   "description": "A pixel-whale splash on launch: covers the Web/Desktop client for about three seconds, then fades back to the workspace.",
   "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "plugin",
+    "startup",
+    "splash",
+    "animation"
+  ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Mevet6080/dsh-plugin-whale-launch.git"
