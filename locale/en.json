@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Whale launch animation",
+    "description": "Covers the interface with a short pixel-whale breach on launch, then fades back to the workspace. It plays once per app launch or browser tab: press Esc or click anywhere to skip, and it ends by itself if playback cannot start. It stays off when the system asks for reduced motion. Turning the plugin off removes the splash entirely. The whale frame atlas comes from the official DeepSeek Harness brand package (MIT)."
+  }
+}

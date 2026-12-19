@@ -1,0 +1,11 @@
+# ============================================================================
+# dsh-plugin-whale-launch —— DSH bundle patch
+# ============================================================================
+# Inserts the plugin row. The row name points at the package so the Loader can
+# resolve the Host half; the browser half is declared by `dsh.client` in
+# package.json and rendered into the frame-wide `shell.overlay` slot.
+# ============================================================================
+
+- insert:
+    - id: whale-launch
+      name: dsh-plugin-whale-launch

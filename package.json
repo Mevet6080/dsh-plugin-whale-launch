@@ -1,0 +1,39 @@
+{
+  "name": "dsh-plugin-whale-launch",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A pixel-whale splash on launch: covers the Web/Desktop client for about three seconds, then fades back to the workspace.",
+  "license": "MIT",
+  "icon": "./icon.png",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "client.src.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "assets",
+    "icon.png",
+    "LICENSE",
+    "NOTICE.md",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer"
+      ]
+    }
+  }
+}
