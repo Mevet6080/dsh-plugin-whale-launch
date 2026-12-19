@@ -5,6 +5,14 @@
   "type": "module",
   "description": "A pixel-whale splash on launch: covers the Web/Desktop client for about three seconds, then fades back to the workspace.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mevet6080/dsh-plugin-whale-launch.git"
+  },
+  "homepage": "https://github.com/Mevet6080/dsh-plugin-whale-launch#readme",
+  "bugs": {
+    "url": "https://github.com/Mevet6080/dsh-plugin-whale-launch/issues"
+  },
   "icon": "./icon.png",
   "exports": {
     ".": "./index.js",
