@@ -3,7 +3,7 @@
 给 DeepSeek Harness 的 Web / Desktop 客户端加一个约三秒的启动动画：界面先被一层主题底色盖住，
 官方像素鲸鱼跃水而出，随后"DEEPSEEK HARNESS"字标与进度细线出现，播放结束淡出回到工作区。
 
-![像素鲸鱼](assets/breach-atlas.webp)
+![启动动画演示](assets/demo.gif)
 
 ## 行为
 
@@ -66,6 +66,7 @@ dsh plugin --profile web add github:Mevet6080/dsh-plugin-whale-launch
 | `client.js` | 构建产物：工厂 + 内联的鲸鱼图集 + 启动动画 |
 | `client.src.js` | 可读源码，`client.js` 由它替换图集占位符生成 |
 | `assets/breach-atlas.webp` | 官方像素鲸图集（MIT，见 `NOTICE.md`） |
+| `assets/demo.gif` | 启动动画演示（约 3 秒） |
 | `locale/en.json`、`locale/zh.json` | 插件标题与描述 |
 | `icon.png` | 插件图标（由图集帧重绘） |
 
