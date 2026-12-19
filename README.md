@@ -20,6 +20,14 @@
 
 ## 安装与关闭
 
+### 从 npm 安装（推荐）
+
+```bash
+dsh plugin --profile web add dsh-plugin-whale-launch
+```
+
+桌面端 profile 可把 `--profile web` 换成 `--profile desktop`；如果之前装过旧版本，请先卸载再安装（插件 id 均为 `whale-launch`）。
+
 ### 从 GitHub 安装
 
 在 DSH 里打开 **插件 → 添加插件**，填入仓库地址：
